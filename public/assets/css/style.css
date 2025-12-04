@@ -1,0 +1,314 @@
+/* Common CSS for Dihterest */
+:root {
+    --primary-color: #e60023;
+    --primary-hover: #bd001c;
+    --bg-light: #f8f9fa;
+    --bg-lighter: #e9ecef;
+    --text-dark: #212529;
+    --text-muted: #6c757d;
+    --border-light: #e9ecef;
+    --shadow-light: 0 2px 8px rgba(0,0,0,0.05);
+    --shadow-medium: 0 10px 30px rgba(0, 0, 0, 0.08);
+    --border-radius: 16px;
+    --border-radius-sm: 12px;
+}
+
+body {
+    background-color: var(--bg-light);
+    color: var(--text-dark);
+}
+
+a{
+    text-decoration: none;
+    color: var(--primary-hover);
+}
+a:hover{
+    color: var(--primary-color);
+}
+
+/* Header Styles */
+.navbar-brand {
+    color: var(--primary-color) !important;
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+.navbar {
+    background: white !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    border-bottom: 1px solid var(--border-light);
+}
+
+/* Card Styles */
+.card, .card img {
+    border: 1px solid var(--border-light);
+    border-radius: var(--border-radius-sm);
+    box-shadow: var(--shadow-light);
+    background: white;
+}
+
+.card-header {
+    background: white;
+    border-bottom: 1px solid var(--border-light);
+}
+
+/* Button Styles */
+.btn-danger {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-danger:hover {
+    background-color: var(--primary-hover);
+    border-color: var(--primary-hover);
+}
+
+.btn-outline-danger {
+    color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.btn-outline-danger:hover {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.bg-main {
+    background-color: var(--primary-color);
+}
+
+/* Search Styles */
+.search-container {
+    position: relative;
+    max-width: 400px;
+}
+
+.search-suggestions {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    background: white;
+    border: 1px solid var(--border-light);
+    border-top: none;
+    border-radius: 0 0 0.375rem 0.375rem;
+    box-shadow: var(--shadow-medium);
+    z-index: 1000;
+    display: none;
+}
+
+.search-suggestion-title {
+    padding: 8px 16px;
+    font-size: 0.8em;
+    font-weight: bold;
+    color: var(--text-muted);
+    border-bottom: 1px solid var(--border-light);
+    background-color: var(--bg-lighter);
+}
+
+.search-suggestion-item {
+    padding: 8px 16px;
+    cursor: pointer;
+    border-bottom: 1px solid var(--bg-lighter);
+    color: var(--text-dark);
+}
+
+.search-suggestion-item:hover {
+    background-color: var(--bg-lighter);
+}
+
+.search-suggestion-item:last-child {
+    border-bottom: none;
+}
+
+/* Masonry Grid */
+.masonry-grid {
+    margin: 0 -10px;
+    min-height: 1500px;
+}
+
+.masonry-item {
+    padding: 10px;
+}
+
+/* Welcome Page Specific */
+.auth-hero {
+    background: linear-gradient(135deg, var(--bg-light) 0%, var(--bg-lighter) 100%);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.auth-card {
+    background: white;
+    border-radius: var(--border-radius);
+    box-shadow: var(--shadow-medium);
+    border: 1px solid var(--border-light);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.feature-card {
+    background: white;
+    border-radius: var(--border-radius-sm);
+    padding: 1.5rem;
+    height: 100%;
+    box-shadow: var(--shadow-light);
+    border: 1px solid var(--border-light);
+}
+
+.brand-text {
+    color: var(--primary-color);
+    font-weight: bold;
+}
+
+/* Form Styles */
+.form-control, .form-select {
+    border: 1px solid var(--border-light);
+    border-radius: var(--border-radius-sm);
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(230, 0, 35, 0.1);
+}
+
+/* Badge Styles */
+.badge {
+    font-weight: normal;
+}
+
+.badge.bg-secondary {
+    background-color: var(--bg-lighter) !important;
+    color: var(--text-dark);
+}
+
+/* Image Container */
+.image-container {
+    max-height: 600px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    background: var(--bg-lighter);
+    border-radius: var(--border-radius-sm) var(--border-radius-sm) 0 0;
+}
+
+/* Modal Styles */
+.modal-content {
+    border-radius: var(--border-radius);
+    border: 1px solid var(--border-light);
+}
+
+.modal-header {
+    border-bottom: 1px solid var(--border-light);
+}
+
+.modal-footer {
+    border-top: 1px solid var(--border-light);
+}
+
+/* Tab Styles */
+.nav-tabs .nav-link {
+    color: var(--text-muted);
+    border: none;
+    padding: 12px 24px;
+}
+
+.nav-tabs .nav-link.active {
+    color: var(--primary-color);
+    background: none;
+    border-bottom: 2px solid var(--primary-color);
+}
+
+.nav-tabs .nav-link:hover {
+    color: var(--primary-color);
+}
+
+/* Footer */
+footer {
+    background: white !important;
+    border-top: 1px solid var(--border-light);
+}
+/* Стили для эффекта наведения с затемнением */
+.post-wrapper {
+    position: relative;
+    display: block;
+}
+
+/* Затемнение при наведении */
+.post-wrapper::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    pointer-events: none;
+    z-index: 1;
+    border-radius: var(--border-radius-sm);
+}
+
+.post-wrapper:hover::after {
+    opacity: 1;
+}
+
+/* Кнопка удаления */
+.delete-post-btn {
+    position: absolute !important;
+    top: 12px;
+    right: 12px;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    border: 2px solid white;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+    opacity: 0;
+    transform: scale(0.8);
+    transition: all 0.3s ease;
+    z-index: 2; /* Выше чем затемнение */
+    pointer-events: none;
+}
+
+.post-wrapper:hover .delete-post-btn {
+    opacity: 1;
+    transform: scale(1);
+    pointer-events: auto;
+}
+
+.delete-post-btn:hover {
+    transform: scale(1.15) !important;
+    background-color: #c82333 !important;
+}
+
+/* Гарантируем правильную работу с Masonry */
+.masonry-grid {
+    display: block;
+}
+
+.masonry-item {
+    break-inside: avoid;
+}
+
+/* Убираем стандартные отступы у карточки */
+.post-wrapper .card {
+    margin-bottom: 0;
+}
+
+/* Чтобы ссылка была поверх всего, но не мешала кнопке */
+.post-wrapper > .card > a {
+    position: relative;
+    z-index: 1;
+    display: block;
+}
